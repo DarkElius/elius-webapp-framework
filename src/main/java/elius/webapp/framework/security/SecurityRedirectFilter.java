@@ -2,9 +2,6 @@ package elius.webapp.framework.security;
 
 import java.io.IOException;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
-
 import elius.webapp.framework.application.ApplicationAttributes;
 import elius.webapp.framework.properties.PropertiesManager;
 import elius.webapp.framework.properties.PropertiesManagerFactory;
@@ -25,9 +22,6 @@ import jakarta.servlet.http.HttpSession;
  * Security redirect filter.
  */
 public class SecurityRedirectFilter implements Filter {
-
-	// Get logger
-	private static Logger logger = LogManager.getLogger(SecurityRedirectFilter.class);
 
 	// Properties file
 	private final PropertiesManager appProperties;
