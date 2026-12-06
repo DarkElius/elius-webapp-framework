@@ -45,32 +45,32 @@ public class AuthenticationLdap {
 	private static Logger logger = LogManager.getLogger(AuthenticationLdap.class);
 
 	// Properties file
-	private PropertiesManager appProperties;
+	private final PropertiesManager appProperties;
 	
 	// Server address
-	private String server;
+	private final String server;
 	// Port
-	private int port;
+	private final int port;
 	// Use secure connection (LDAPs)
 	private boolean useSecure;
 	// Connection
 	private LDAPConnection connection;
 	// Base distinguished name
-	private String baseDn;
+	private final String baseDn;
 	// Group base distinguished name
-	private String groupBaseDn;
+	private final String groupBaseDn;
 	// Search guest group
-	private String groupSearchGuests;
+	private final String groupSearchGuests;
 	// Search user group
-	private String groupSearchUsers;
+	private final String groupSearchUsers;
 	// Search power user group
-	private String groupSearchPowerUsers;
+	private final String groupSearchPowerUsers;
 	// Search administrators group
-	private String groupSearchAdministrators;
+	private final String groupSearchAdministrators;
 	// Attribute for userId
-	private String attUserId;
+	private final String attUserId;
 	// Attribute for complete name
-	private String attCompleteName;
+	private final String attCompleteName;
 
 
 	

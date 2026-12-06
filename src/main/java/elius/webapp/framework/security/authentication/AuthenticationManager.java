@@ -40,13 +40,13 @@ public class AuthenticationManager {
 	private String enableAuthentication;
 	
 	// LDAP Manager
-	private AuthenticationLdap ldapManager;
+	private final AuthenticationLdap ldapManager;
 	
 	// Response message
 	private String response;
 	
 	// Property file
-	private PropertiesManager appProperties;
+	private final PropertiesManager appProperties;
 	
 	
 	/**
